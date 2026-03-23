@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Revista Devora</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-container">
+    
+    <nav class="nav-left">
+      <ul class="nav-list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+        <li><a href="storytime.html">Storytime</a></li>
+        <li><a href="hobbie.html">Hobbie</a></li>
+      </ul>
+    </nav>
+
+    
+    <div class="logo-right">
+      <h1>Revista</h1>
+    </div>
+  </div>
+</header>
+
+
+
+
+ <main class="contenedor">
+  <section id="intro" class="hero">
+    <h2 class="subtitulo-logo">Devora</h2>
+    <p class="descripcion-subtitulo">
+      Diseñadoras expresándose de su vida para no sucumbir ante el estrés
+    </p>
+    <p>
+      En la edición de este mes, nos reunimos en la UC para buscar a las estudiantes más sobreexplotadas de este semestre y nos encontramos con este grupo de flojas.
+    </p>
+  </section>
+</main>
+
+    <section>
+      <h2 class="bienvenida">Conozcan a</h2>
+      <h2 id= "grupo" class="services">Las Chismorrosas</h2>
+      <div class="card-grid">
+        <article class="card">
+           
+          <h3>Colito</h3>
+             <h5>Colomba Benko</h5>
+                <p>21 años, diseñadora industrial, "Pokemona manic pixy girl"</p>
+                  <p class="max"> Taller es un martirio cada día. </p>
+        </article>
+        <article class="card">
+        
+          <h3>Sennie</h3>
+            <h5>Constanza Castillo</h5>
+               <p>21 años, diseñadora industrial, "Me falta tiempo" </p>
+                  <p class="max"> Actualmente todo. </p>
+        </article>
+        <article class="card">
+     
+          <h3>Sharon</h3>
+            <h5>Yamna Lopez</h5>
+               <p>20 años, diseñadora textil, "¿Y si no voy?"</p>
+                   <p class="max">La practica la tiene mal.</p>
+        </article>
+        <article class="card">
+    
+          <h3>Soosoo</h3>
+            <h5>Isabela Soto</h5>
+               <p>20 años, diseñadora editorial, "Un dibujo más y me duermo"</p>
+                   <p class="max"> En editorial no esta soportando. </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+    <section>
+      <h2 id="explote" class="services"> Titulo </h2>
+      <div class="cards">
+        <article class="card">
+            <img src="" alt="">
+          <h3></h3>
+          <p></p>        
+         </article>
+        <article class="card">
+             <img src="" alt="">
+          <h3></h3>
+          <p></p>        
+         </article>
+        <article class="card">
+            <img src="" alt="">
+          <h3></h3>
+          <p></p>
+        </article>
+      </div>
+    </section>
+
+  <footer class="site-footer">
+    <div class="contenedor">
+      <p>&copy; 2025 . Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+<script>
+document.addEventListener('mousemove', e => {
+  const heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.style.left = e.pageX + 'px';
+  heart.style.top = e.pageY + 'px';
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 1500);
+});
+</script>
+
+
+<div id="imageModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImage">
+  <div id="caption"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+</body>
+</html>

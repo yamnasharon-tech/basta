@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Revista Devora</title>
+  <link rel="stylesheet" href="hobbie.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-container">
+    <nav class="nav-left">
+      <ul class="nav-list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="preguntas.html">Preguntas</a></li>
+        <li><a href="storytime.html">Storytime</a></li>
+        <li><a href="hobbie.html">Hobbie</a></li>
+      </ul>
+    </nav>
+    <div class="logo-right">
+      <h1>Revista</h1>
+    </div>
+  </div>
+</header>
+
+<!-- Introducción -->
+<section>
+  <h2 class="services">¿Cuál es tu hobbie?</h2>
+
+ <h2 class="services2"> Las Chismorrosas nos cuentan un poco de las mayores pasiones de sus vidas, las que evitan que caigan en la locura estudiantil llamada universidad.
+  </h2>
+</section>
+
+
+
+<!-- Hobbie Colito -->
+<article class="hobbie-container hob1">
+  <h2 class="services">Colito</h2>
+  <div class="hobbie-images">
+    <img src="" alt="Colito realizando su hobbie">
+    <img src="" alt="Resultado de la actividad de Colito">
+  </div>
+  <div class="hobbie-text">
+    <p>Descripción de la actividad, de cómo la conocieron, cuánto tiempo conlleva, etc.</p>
+    <p class="max">Aquí escribir en una frase qué fue lo más difícil del hobbie</p>
+    <p>Qué tal la llevan hasta ahora, con la universidad, vida personal, etc.</p>
+  </div>
+</article>
+
+<!-- Hobbie Sennie -->
+<article class="hobbie-container hob2">
+  <h2 class="services">Sennie</h2>
+  <div class="hobbie-images">
+    <img src="" alt="Sennie realizando su hobbie">
+    <img src="" alt="Resultado de la actividad de Sennie">
+  </div>
+  <div class="hobbie-text">
+    <p>Descripción de la actividad, de cómo la conocieron, cuánto tiempo conlleva, etc.</p>
+    <p class="max">Aquí escribir en una frase qué fue lo más difícil del hobbie</p>
+    <p>Qué tal la llevan hasta ahora, con la universidad, vida personal, etc.</p>
+  </div>
+</article>
+
+<!-- Hobbie Sharon -->
+<article class="hobbie-container hob1">
+  <h2 class="services">Sharon</h2>
+  <div class="hobbie-images">
+    <img src="" alt="Sharon realizando su hobbie">
+    <img src="" alt="Resultado de la actividad de Sharon">
+  </div>
+  <div class="hobbie-text">
+    <p>Descripción de la actividad, de cómo la conocieron, cuánto tiempo conlleva, etc.</p>
+    <p class="max">Aquí escribir en una frase qué fue lo más difícil del hobbie</p>
+    <p>Qué tal la llevan hasta ahora, con la universidad, vida personal, etc.</p>
+  </div>
+</article>
+
+<!-- Hobbie Soosoo -->
+<article class="hobbie-container hob2">
+  <h2 class="services">Soosoo</h2>
+  <div class="hobbie-images">
+    <img src="" alt="Soosoo realizando su hobbie">
+    <img src="" alt="Resultado de la actividad de Soosoo">
+  </div>
+  <div class="hobbie-text">
+    <p>Descripción de la actividad, de cómo la conocieron, cuánto tiempo conlleva, etc.</p>
+    <p class="max">Aquí escribir en una frase qué fue lo más difícil del hobbie</p>
+    <p>Qué tal la llevan hasta ahora, con la universidad, vida personal, etc.</p>
+  </div>
+</article>
+
+<footer class="site-footer">
+  <div class="contenedor">
+    <p>&copy; 2025 . Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('mousemove', e => {
+  const heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.style.left = e.pageX + 'px';
+  heart.style.top = e.pageY + 'px';
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 1500);
+});
+</script>
+
+
+
+
+
+</body>
+</html>
